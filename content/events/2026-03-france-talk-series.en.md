@@ -38,7 +38,7 @@ This webinar marks a new step in the Chapter's journey to bring together the str
 
 ## How to Join
 
-- **Zoom Link:** [Join Meeting](https://univ-eiffel.zoom.us/j/83700336168) (Passcode: France2026)
+- **Zoom Link:** [Join Meeting](https://univ-eiffel.zoom.us/j/83700336168)
 - Participants will have the opportunity to engage in a live Q&A
 
 The webinar is open to all professionals, researchers, academics, and practitioners interested in Intelligent Transportation Systems in France, across Europe, and beyond.

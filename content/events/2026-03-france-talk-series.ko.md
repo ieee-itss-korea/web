@@ -38,7 +38,7 @@ location: "온라인 (Zoom)"
 
 ## 참가 방법
 
-- **Zoom 링크:** [회의 참가](https://univ-eiffel.zoom.us/j/83700336168) (암호: France2026)
+- **Zoom 링크:** [회의 참가](https://univ-eiffel.zoom.us/j/83700336168)
 - 라이브 Q&A 세션을 통해 질문 가능
 
 한국 시간 기준 늦은 밤이지만, 자율주행·협력형 모빌리티(CCAM) 분야에 관심 있는 분들의 많은 참여 부탁드립니다!

@@ -28,7 +28,7 @@ Recent advances in public transit operations, control, and planning, with emphas
 
 ## How to Join
 
-- **Zoom Link:** [Join Meeting](https://univ-eiffel.zoom.us/j/84245369690) (Passcode: eHa5rUHf)
+- **Zoom Link:** [Join Meeting](https://univ-eiffel.zoom.us/j/84245369690)
 - **Meeting ID:** 842 4536 9690
 - See also the [IEEE ITSS France Chapter LinkedIn announcement](https://www.linkedin.com/posts/join-our-cloud-hd-video-meeting-share-7457427931783630849-FEGF).
 
