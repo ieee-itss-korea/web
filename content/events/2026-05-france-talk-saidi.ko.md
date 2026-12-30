@@ -28,7 +28,7 @@ Saeid Saidi 교수(University of Calgary)가 대중교통 운영·제어·계획
 
 ## 참가 방법
 
-- **Zoom 링크:** [회의 참가](https://univ-eiffel.zoom.us/j/84245369690) (암호: eHa5rUHf)
+- **Zoom 링크:** [회의 참가](https://univ-eiffel.zoom.us/j/84245369690)
 - **회의 ID:** 842 4536 9690
 - [IEEE ITSS France Chapter LinkedIn 공지](https://www.linkedin.com/posts/join-our-cloud-hd-video-meeting-share-7457427931783630849-FEGF)도 참고하시기 바랍니다.
 
